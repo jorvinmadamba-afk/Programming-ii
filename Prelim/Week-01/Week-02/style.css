@@ -1,0 +1,47 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+.profile-image {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card {
+    border-radius: 10px;
+}
+
+footer {
+    margin-top: 30px;
+}
+
+@media (max-width: 576px) {
+
+    header h2 {
+        font-size: 22px;
+    }
+
+    header nav {
+        gap: 10px !important;
+    }
+
+    .profile-image {
+        width: 130px;
+        height: 130px;
+    }
+
+}
